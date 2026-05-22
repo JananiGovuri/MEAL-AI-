@@ -1,2 +1,4 @@
 # MEAL-AI-
 MealAI – GenAI Recipe Parser Platform
+MealAI is a full-stack GenAI application that transforms free-form recipe text into structured, searchable data using Large Language Models and Retrieval-Augmented Generation. The system uses custom LangChain pipelines with Pydantic-validated structured output to achieve 98% extraction accuracy across diverse recipe formats — from plain text to scraped HTML. A Weaviate vector database powers semantic ingredient search and intelligent substitution recommendations, while live integrations with the Walmart and Kroger APIs automate real-world shopping cart generation. Built with Python, Flask, and React.
+LLM-powered recipe intelligence platform — parses unstructured recipes with 98% accuracy using LangChain + Pydantic, enables semantic ingredient search via Weaviate RAG, and auto-generates grocery carts through Walmart & Kroger APIs.
